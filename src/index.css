@@ -91,3 +91,16 @@ form .input-group button {
   color: white;
   cursor: pointer;
 }
+.button{
+  display: block;
+   padding: 6px;
+  border: none;
+  background: green;
+  font-weight: bold;
+  color: white;
+  cursor: pointer;
+  border-radius: 6px;
+  margin: 0 10px;
+
+}
+
